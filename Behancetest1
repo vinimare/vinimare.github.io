@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Texto do Portfólio</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 10px;
+      background-color: transparent; /* Permite herdar o fundo do Behance */
+    }
+    .layout-bilingue {
+      max-width: 100%;
+      margin: 0 auto;
+      font-family: sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333333; /* Mude para #ffffff se o fundo do seu Behance for escuro */
+    }
+    .linha-texto {
+      display: flex;
+      justify-content: space-between;
+      gap: 50px;
+      margin-bottom: 30px;
+    }
+    .coluna-pt {
+      flex: 1;
+      text-align: left;
+    }
+    .coluna-en {
+      flex: 1;
+      text-align: right;
+      color: #666666; /* Mude para um cinza mais claro caso use fundo escuro */
+    }
+    @media (max-width: 768px) {
+      .linha-texto {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .coluna-en {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="layout-bilingue">
+    <div class="linha-texto">
+      <div class="coluna-pt">
+        Aqui vai o seu texto em português.
+      </div>
+      <div class="coluna-en">
+        Here goes your English text.
+      </div>
+    </div>
+    
+    </div>
+
+</body>
+</html>
